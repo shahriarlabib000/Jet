@@ -36,6 +36,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.83147, 0)
 
 [node name="ground" type="Camera3D" parent="." unique_id=506283434 groups=["cam"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.40159, 0)
+near = 5.0
 far = 400000.0
 
 [node name="UIs" type="Node2D" parent="." unique_id=445351284]

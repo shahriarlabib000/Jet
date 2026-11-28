@@ -1199,10 +1199,12 @@ margin = 5.0
 [node name="thirdPerson" type="Camera3D" parent="tppNode/Node3D/SpringArm3D" unique_id=210830421 groups=["cam"]]
 transform = Transform3D(-1, 0, 8.74228e-08, 0, 1, 0, -8.74228e-08, 0, -1, 0, 0, -10)
 current = true
+near = 1.0
 far = 400000.0
 
 [node name="firstPerson" type="Camera3D" parent="." unique_id=15368664 groups=["cam"]]
 transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 1.88128, 1.29941)
+near = 0.5
 far = 400000.0
 script = ExtResource("3_xr34w")
 
